@@ -12,6 +12,8 @@
 
 <p align="center">一组面向 iOS 高级网络工具 <a href="https://apps.apple.com/app/loon/id1373567447">Loon</a> 的去广告与会员解锁插件集合。</p>
 
+<p align="center">本仓库基于上游仓库 <a href="https://github.com/devchristian1337/loon-plugins">devchristian1337/loon-plugins</a> 进行汉化，规则、脚本与功能均沿用上游原作者，原作者署名保持不变。</p>
+
 ## 📋 目录
 
 - [可用插件](#available-plugins)
