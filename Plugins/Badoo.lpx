@@ -1,12 +1,12 @@
-#!name = Badoo AdBlock
-#!desc = Blocks the advertising SDKs used by the Badoo app (banners, interstitials, videos). No MITM required. Note: Loon applies plugin rules to all traffic, so these ad networks (AdMob, AppLovin, Unity Ads and others) are blocked in every app, including rewarded videos in games.
+#!name = Badoo 去广告
+#!desc = 拦截 Badoo App 使用的广告 SDK（横幅、插屏、视频广告），无需 MITM。注意：Loon 会把插件规则作用于全部流量，因此这些广告网络（AdMob、AppLovin、Unity Ads 等）在所有 App 中都会被拦截，包括游戏里的激励视频。
 #!openUrl = https://loon-plugins.vercel.app
 #!author = devchristian1337
-#!tag = Badoo, AdBlock
+#!tag = Badoo, 去广告
 #!system = iOS,iPadOS,macOS
 #!loon_version = 3.3.4(898)
-#!homepage = https://github.com/devchristian1337/loon-plugins/blob/main/README.md
-#!icon = https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/App-Icons/badoo-adblock.png
+#!homepage = https://github.com/ld8093/loon-plugins/blob/main/README.md
+#!icon = https://raw.githubusercontent.com/ld8093/loon-plugins/refs/heads/main/App-Icons/badoo-adblock.png
 #!date = 2026-11-01
 
 [Rule]
