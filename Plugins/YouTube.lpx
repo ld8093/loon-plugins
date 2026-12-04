@@ -1,5 +1,5 @@
 #!name = YouTube
-#!desc = 去除 YouTube App 广告（信息流、搜索、Shorts 与播放器），可选后台播放、隐藏 Shorts 货架与底部按钮、手动或远程频道黑名单，字幕可译为简体中文或英文。日志默认仅采集媒体响应头，完整采样可能增加延迟。需开启 MITM 并信任证书。
+#!desc = 去除 YouTube App 广告（信息流、搜索、Shorts 与播放器），可选后台播放、隐藏 Shorts 货架与底部按钮、手动或远程频道黑名单，字幕可译为简体中文或英文。日志默认仅采集媒体响应头，完整采样可能增加延迟。需开启 MITM 并信任证书。本插件仅对界面文案做汉化，规则、脚本与功能均沿用上游原作者；原插件：https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/YouTube.lpx
 #!openUrl = https://loon-plugins.vercel.app
 #!author = devchristian1337
 #!tag = YouTube, 去广告
