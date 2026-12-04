@@ -1,16 +1,16 @@
 #!name = SoundCloud
-#!desc = Unlocks SoundCloud Go+ features. Hiding the Upgrade tab and the "listen without ads" badge is optional.
+#!desc = 解锁 SoundCloud Go+ 功能。可选择隐藏"升级"标签页和"无广告收听"标识。
 #!openUrl = https://loon-plugins.vercel.app
 #!author = devchristian1337
-#!tag = SoundCloud, Premium
+#!tag = SoundCloud, 会员
 #!system = iOS,iPadOS,macOS
 #!loon_version = 3.3.4(898)
-#!homepage = https://github.com/devchristian1337/loon-plugins/blob/main/README.md
-#!icon = https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/App-Icons/soundcloud.png
+#!homepage = https://github.com/ld8093/loon-plugins/blob/main/README.md
+#!icon = https://raw.githubusercontent.com/ld8093/loon-plugins/refs/heads/main/App-Icons/soundcloud.png
 #!date = 2026-11-01
 
 [Argument]
-hide_upsells = switch,true,tag=Hide upgrade entry points,desc=Removes the Upgrade tab and the "listen without ads" badge. When off, the Go+ unlock is kept and the entry points stay visible
+hide_upsells = switch,true,tag=隐藏升级入口,desc=移除"升级"标签页和"无广告收听"标识。关闭时仍保留 Go+ 解锁，入口保持可见
 
 [Script]
 http-response https://api-mobile.soundcloud.com/configuration/ios script-path=https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/SoundCloud/soundcloud.js,requires-body=true,timeout=10,argument=[{hide_upsells}],tag=SoundCloud Go+

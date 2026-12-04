@@ -1,20 +1,20 @@
-#!name = X AdBlock
-#!desc = Removes the promoted posts and ad carousels from the Home timeline of the X (Twitter) web app, used in Safari or added to the Home Screen. Optional: hide the "Who to follow" and message prompt modules. The native X app pins its certificates and is not supported.
+#!name = X 去广告
+#!desc = 在 Safari 中打开或添加到主屏幕的 X（Twitter）网页版中，移除首页信息流的推广帖子和广告轮播。可选：隐藏"推荐关注"和消息提示模块。X 原生 App 固定了证书，不受支持。
 #!openUrl = https://loon-plugins.vercel.app
 #!author = devchristian1337
-#!tag = X, AdBlock
+#!tag = X, 去广告
 #!system = iOS,iPadOS,macOS
 #!loon_version = 3.3.4(898)
-#!homepage = https://github.com/devchristian1337/loon-plugins/blob/main/README.md
-#!icon = https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/App-Icons/x.png
+#!homepage = https://github.com/ld8093/loon-plugins/blob/main/README.md
+#!icon = https://raw.githubusercontent.com/ld8093/loon-plugins/refs/heads/main/App-Icons/x.png
 #!date = 2026-11-06
 
 [Argument]
-remove_promoted = switch,true,tag=Remove promoted posts,desc=Removes the entries marked as promoted in the timeline, both single posts and promoted items inside conversation modules. Entries whose id starts with "promoted" are always removed
-remove_ad_carousels = switch,true,tag=Remove ad carousels,desc=Removes the carousel modules of the timeline, the format X uses for multi-card ads
-remove_who_to_follow = switch,false,tag=Hide "Who to follow",desc=Removes the "Who to follow" suggestion modules from the timeline
-remove_message_prompt = switch,false,tag=Hide message prompts,desc=Removes the message prompt and inbox modules from the timeline
-debug = switch,false,tag=Debug log,desc=Writes one line per timeline response in the Loon script log, with the number of entries removed per rule
+remove_promoted = switch,true,tag=移除推广帖子,desc=移除信息流中标记为推广的条目，包括单条帖子和会话模块内的推广内容；ID 以 promoted 开头的条目始终移除
+remove_ad_carousels = switch,true,tag=移除广告轮播,desc=移除信息流的轮播模块，即 X 用于多卡片广告的版式
+remove_who_to_follow = switch,false,tag=隐藏"推荐关注",desc=移除信息流中的"推荐关注"建议模块
+remove_message_prompt = switch,false,tag=隐藏消息提示,desc=移除信息流中的消息提示和收件箱模块
+debug = switch,false,tag=调试日志,desc=每条信息流响应在 Loon 脚本日志中写一行，记录各规则移除的条目数
 
 [Script]
 http-response ^https:\/\/(api\.x\.com|api\.twitter\.com|x\.com)\/(i\/api\/)?graphql\/[^/]+\/(HomeTimeline|HomeLatestTimeline) script-path=https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/X/x-adblock.js,requires-body=true,binary-body-mode=false,timeout=10,argument=[{remove_promoted},{remove_ad_carousels},{remove_who_to_follow},{remove_message_prompt},{debug}],tag=X timeline ads
