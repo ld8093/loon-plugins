@@ -1,5 +1,5 @@
 #!name = X 去广告
-#!desc = 在 Safari 中打开或添加到主屏幕的 X（Twitter）网页版中，移除首页信息流的推广帖子和广告轮播。可选：隐藏"推荐关注"和消息提示模块。X 原生 App 固定了证书，不受支持。
+#!desc = 在 Safari 中打开或添加到主屏幕的 X（Twitter）网页版中，移除首页信息流的推广帖子和广告轮播。可选：隐藏"推荐关注"和消息提示模块。X 原生 App 固定了证书，不受支持。本插件仅对界面文案做汉化，规则、脚本与功能均沿用上游原作者；原插件：https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/X.lpx
 #!openUrl = https://loon-plugins.vercel.app
 #!author = devchristian1337
 #!tag = X, 去广告
