@@ -1,5 +1,5 @@
 #!name = Badoo 去广告
-#!desc = 拦截 Badoo App 使用的广告 SDK（横幅、插屏、视频广告），无需 MITM。注意：Loon 会把插件规则作用于全部流量，因此这些广告网络（AdMob、AppLovin、Unity Ads 等）在所有 App 中都会被拦截，包括游戏里的激励视频。本插件仅对界面文案做汉化，规则、脚本与功能均沿用上游原作者；原插件：https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/Badoo.lpx
+#!desc = 拦截 Badoo App 使用的广告 SDK（横幅、插屏、视频广告），无需 MITM。注意：Loon 会把插件规则作用于全部流量，因此这些广告网络（AdMob、AppLovin、Unity Ads 等）在所有 App 中都会被拦截，包括游戏里的激励视频。\n本插件仅对界面文案做汉化，规则、脚本与功能均沿用上游原作者；\n原插件：https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/Badoo.lpx
 #!openUrl = https://loon-plugins.vercel.app
 #!author = devchristian1337
 #!tag = Badoo, 去广告
