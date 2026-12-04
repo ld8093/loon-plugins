@@ -1,12 +1,12 @@
-#!name = Tinder AdBlock
-#!desc = Hides the ads in the card stack and the Gold/Platinum upsells of the Tinder app. Premium features are not unlocked: they are enforced by the server.
+#!name = Tinder 去广告
+#!desc = 隐藏 Tinder 卡片堆中的广告以及 Gold/Platinum 付费弹窗。会员功能未解锁：相关能力由服务器端强制校验。
 #!openUrl = https://loon-plugins.vercel.app
 #!author = devchristian1337
-#!tag = Tinder, AdBlock
+#!tag = Tinder, 去广告
 #!system = iOS,iPadOS,macOS
 #!loon_version = 3.3.4(898)
-#!homepage = https://github.com/devchristian1337/loon-plugins/blob/main/README.md
-#!icon = https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/App-Icons/tinder.png
+#!homepage = https://github.com/ld8093/loon-plugins/blob/main/README.md
+#!icon = https://raw.githubusercontent.com/ld8093/loon-plugins/refs/heads/main/App-Icons/tinder.png
 #!date = 2026-11-01
 
 [Script]
