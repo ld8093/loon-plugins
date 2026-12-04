@@ -1,31 +1,31 @@
 #!name = YouTube
-#!desc = Removes ads from the YouTube app (feed, search, Shorts and player), optional background playback, Shorts shelves and bottom bar buttons hiding, manual or remote channel blocklist, subtitle translation to zh-CN or en-US. Logging captures media response headers only by default, full sampling may add delay. Requires MITM with a trusted certificate.
+#!desc = 去除 YouTube App 广告（信息流、搜索、Shorts 与播放器），可选后台播放、隐藏 Shorts 货架与底部按钮、手动或远程频道黑名单，字幕可译为简体中文或英文。日志默认仅采集媒体响应头，完整采样可能增加延迟。需开启 MITM 并信任证书。
 #!openUrl = https://loon-plugins.vercel.app
 #!author = devchristian1337
-#!tag = YouTube, AdBlock
+#!tag = YouTube, 去广告
 #!system = iOS,iPadOS,macOS
 #!loon_version = 3.5.1(983)
-#!homepage = https://github.com/devchristian1337/loon-plugins/blob/main/README.md
-#!icon = https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/App-Icons/youtube.png
+#!homepage = https://github.com/ld8093/loon-plugins/blob/main/README.md
+#!icon = https://raw.githubusercontent.com/ld8093/loon-plugins/refs/heads/main/App-Icons/youtube.png
 #!date = 2026-11-07
 
 [Argument]
-background_playback = switch,false,tag=Background playback,desc=Keeps audio playing for regular videos after switching app or locking the screen. Live streams and restricted content are still decided by YouTube
-playback_region = select,"original","CN","HK","TW","US","JP","KR","SG","GB","DE","RU",tag=Playback request region,desc=original keeps the current region. Only changes the client gl parameter of playback requests, the exit IP is unchanged. Does not affect ad blocking
-translation_enabled = switch,false,tag=Subtitle translation,desc=Translates existing subtitles into the selected target language. When off, the original subtitle request is kept
-translation_target = select,"zh-CN","en-US",tag=Subtitle target language,desc=Only converts existing subtitle tracks (Simplified Chinese zh-CN or US English en-US). Videos without subtitles cannot be translated. Audio track, title and description are unchanged
-hide_home_shorts = switch,false,tag=Hide Home Shorts,desc=Removes the Shorts shelf from the Home feed. Other pages are kept, the bottom Shorts tab has its own switch
-hide_shorts_everywhere = switch,false,tag=Hide Shorts shelves everywhere,desc=Removes the Shorts shelves from every feed of the app, including search results, Subscriptions and channel pages, when they use the same shelf layout as the Home feed. Includes the Home shelf, so the Home switch is not needed. Single Shorts results and the Shorts tab are kept
-hide_shorts_tab = switch,false,tag=Hide Shorts tab,desc=Removes the Shorts button from the bottom bar of the app. Shorts stay reachable from the feed and from channels. The app caches the bar for about an hour, so restart it to see the change
-hide_create_button = switch,false,tag=Hide Create button,desc=Removes the Create (+) button from the bottom bar of the app. Uploads stay possible from other entry points. The app caches the bar for about an hour, so restart it to see the change
-blocked_channels = input,"",tag=Blocked channels,desc=Channel IDs, @handles or full channel names separated by spaces. Prefer channel IDs, use handle or ID for names containing spaces. Leave empty to disable. Only hides videos whose owner can be identified
-blocked_channels_url = input,"",tag=Remote blocked channels URL,desc=Public HTTPS plain-text direct link (e.g. GitHub Raw). Local cache refreshes hourly when the scheduled update is on. To refresh now, with the scheduled update on, run its script manually from the plugin script list. Merged with the manual list. Leave empty to disable
-blocked_channels_update = switch,false,tag=Blocked channels scheduled update,desc=Refreshes the remote blocked channels list every hour. Only needed with a remote list URL: when off, the hourly task is disabled and cannot be run manually either, so the cached list stays as it is
-log_enabled = switch,false,tag=Logging tool,desc=Starts automatically on the first matched request and notifies the log entry point. When turned off, the next API hit clears the log and stops sampling, download it first if you need it. Full sampling may add delay
-quality_research = switch,false,tag=Quality research sampling,desc=Only active when the logging tool is on. Records recognizable quality and format parameters and reads small media POST requests for comparison. Does not switch quality automatically
-media_capture_mode = select,"headers","full",tag=Media sampling mode,desc=Only active when the logging tool is on, disabled automatically when logging is off. headers records response headers only. full reads the whole response for development and may add delay
-log_level = select,"info","debug","warn","error",tag=Log level,desc=info keeps the full redacted trace. error keeps errors only. debug keeps debug level. warn keeps warnings and errors
-capture_budget = select,"32","16","64",tag=Log capacity (MB),desc=Recording stops when the limit is reached, existing samples are kept. Clear after exporting
+background_playback = switch,false,tag=后台播放,desc=切出 App 或锁屏后，普通视频继续播放声音。直播与受限内容仍由 YouTube 决定
+playback_region = select,"original","CN","HK","TW","US","JP","KR","SG","GB","DE","RU",tag=播放请求地区,desc=original 保持当前地区。仅修改播放请求的客户端 gl 参数，出口 IP 不变，不影响去广告
+translation_enabled = switch,false,tag=字幕翻译,desc=将已有字幕翻译为所选目标语言。关闭时保留原始字幕请求
+translation_target = select,"zh-CN","en-US",tag=字幕目标语言,desc=仅转换已有字幕轨（简体中文 zh-CN 或美式英语 en-US）。无字幕视频无法翻译；音轨、标题与简介保持不变
+hide_home_shorts = switch,false,tag=隐藏首页 Shorts,desc=移除首页信息流的 Shorts 货架，其他页面保留；底部 Shorts 标签有独立开关
+hide_shorts_everywhere = switch,false,tag=全局隐藏 Shorts 货架,desc=在 App 所有信息流（含搜索结果、订阅页和频道页）中移除 Shorts 货架，前提是它们采用与首页相同的货架布局。已包含首页货架，无需再开首页开关；单个 Shorts 结果与 Shorts 标签保留
+hide_shorts_tab = switch,false,tag=隐藏 Shorts 标签,desc=移除底部栏的 Shorts 按钮，仍可从信息流和频道进入 Shorts。底部栏约缓存一小时，需重启 App 生效
+hide_create_button = switch,false,tag=隐藏创作按钮,desc=移除底部栏的创作（+）按钮，仍可从其他入口上传。底部栏约缓存一小时，需重启 App 生效
+blocked_channels = input,"",tag=屏蔽频道,desc=频道 ID、@用户名或完整频道名，以空格分隔。优先使用频道 ID；名称含空格时用用户名或 ID。留空则关闭。仅隐藏可识别归属者的视频
+blocked_channels_url = input,"",tag=远程频道黑名单地址,desc=公开的 HTTPS 纯文本直链（如 GitHub Raw）。开启定时更新后本地缓存每小时刷新；如需立即刷新，在定时更新开启时从插件脚本列表手动运行对应脚本。与手动名单合并。留空则关闭
+blocked_channels_update = switch,false,tag=频道黑名单定时更新,desc=每小时刷新远程频道黑名单。仅在使用远程名单地址时需要；关闭后定时任务停用，也无法手动运行，缓存名单保持原样
+log_enabled = switch,false,tag=日志工具,desc=首次匹配请求时自动启动并提示日志入口。关闭后下一次 API 请求会清空日志并停止采样；如需留存请先下载。完整采样可能增加延迟
+quality_research = switch,false,tag=画质研究采样,desc=仅在日志工具开启时生效。记录可识别的画质与格式参数，并读取少量媒体 POST 请求用于比对。不会自动切换画质
+media_capture_mode = select,"headers","full",tag=媒体采样模式,desc=仅在日志工具开启时生效，关闭日志后自动停用。headers 仅记录响应头；full 读取完整响应，供开发使用，可能增加延迟
+log_level = select,"info","debug","warn","error",tag=日志级别,desc=info 保留完整的脱敏记录；error 仅保留错误；debug 保留调试级别；warn 保留警告与错误
+capture_budget = select,"32","16","64",tag=日志容量（MB）,desc=达到上限即停止记录，已有采样保留；导出后请清空
 
 [Rule]
 # Force API and playback negotiation to fall back from QUIC to TCP so MITM/scripts can inspect it. Media bodies are not rejected.
