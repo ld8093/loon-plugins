@@ -1,5 +1,5 @@
 #!name = SoundCloud
-#!desc = 解锁 SoundCloud Go+ 功能。可选择隐藏"升级"标签页和"无广告收听"标识。本插件仅对界面文案做汉化，规则、脚本与功能均沿用上游原作者；原插件：https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/SoundCloud.lpx
+#!desc = 解锁 SoundCloud Go+ 功能。可选择隐藏"升级"标签页和"无广告收听"标识。\n本插件仅对界面文案做汉化，规则、脚本与功能均沿用上游原作者；\n原插件：https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/SoundCloud.lpx
 #!openUrl = https://loon-plugins.vercel.app
 #!author = devchristian1337
 #!tag = SoundCloud, 会员
