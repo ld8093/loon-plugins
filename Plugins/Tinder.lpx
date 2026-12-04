@@ -1,5 +1,5 @@
 #!name = Tinder 去广告
-#!desc = 隐藏 Tinder 卡片堆中的广告以及 Gold/Platinum 付费弹窗。会员功能未解锁：相关能力由服务器端强制校验。本插件仅对界面文案做汉化，规则、脚本与功能均沿用上游原作者；原插件：https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/Tinder.lpx
+#!desc = 隐藏 Tinder 卡片堆中的广告以及 Gold/Platinum 付费弹窗。会员功能未解锁：相关能力由服务器端强制校验。\n本插件仅对界面文案做汉化，规则、脚本与功能均沿用上游原作者；\n原插件：https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/Tinder.lpx
 #!openUrl = https://loon-plugins.vercel.app
 #!author = devchristian1337
 #!tag = Tinder, 去广告
