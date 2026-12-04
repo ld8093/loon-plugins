@@ -1,5 +1,5 @@
 #!name = Spotify
-#!desc = 去除 Spotify 广告并解锁部分会员功能。音质无法设置为"极高"。可选：隐藏播放页推荐流、设置页会员信息和 AI DJ。启用插件后需重新登录以应用完整配置。本插件仅对界面文案做汉化，规则、脚本与功能均沿用上游原作者；原插件：https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/Spotify.lpx
+#!desc = 去除 Spotify 广告并解锁部分会员功能。音质无法设置为"极高"。可选：隐藏播放页推荐流、设置页会员信息和 AI DJ。启用插件后需重新登录以应用完整配置。\n本插件仅对界面文案做汉化，规则、脚本与功能均沿用上游原作者；\n原插件：https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/Spotify.lpx
 #!openUrl = https://loon-plugins.vercel.app
 #!author = devchristian1337
 #!tag = Spotify, 去广告, 会员
